@@ -46,7 +46,24 @@ The project includes the following tables:
 - Delivery Success Rate: 73.74%
 - Failed Deliveries: 295
 - Rescheduled Deliveries: 318
+## 📊 Dashboard Preview
+### 1. Executive Summary
+![Executive Summary](DASHBOARDS%20SCREENSHOTS/Executive%20Summary.png)
 
+### 2. Delivery Demand
+![Delivery Demand](DASHBOARDS%20SCREENSHOTS/Delivery%20Demand.png)
+
+### 3. Customer Behaviour
+![Customer Behaviour](DASHBOARDS%20SCREENSHOTS/Customer%20Behaviour.png)
+
+### 4. Delivery Performance
+![Delivery Performance](DASHBOARDS%20SCREENSHOTS/Delivery%20Performance.png)
+
+### 5. Driver & Vehicle Performance
+![Driver and Vehicle Performance](DASHBOARDS%20SCREENSHOTS/Driver%20and%20Vehicle%20Performance.png)
+
+### 6. Delivery Problems
+![Delivery Problems](DASHBOARDS%20SCREENSHOTS/Delivery%20Problems.png)
 ## Analysis Objectives
 - Analyse delivery demand and ordering trends.
 - Understand customer ordering patterns.
